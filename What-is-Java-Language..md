@@ -1,0 +1,1 @@
+Java is a high-level, object-oriented, and platform-independent programming language. It was developed by Sun Microsystems (now owned by Oracle) and released in 1995. Java is widely used for developing web, desktop, mobile, and enterprise applications.
